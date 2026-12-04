@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/obsidianlauncherofficial/Obsidian-launcher-Official/releases/latest"><b>Download the latest release</b></a>
+  <a href="https://github.com/obsidianlauncherofficial/Obsidian-launcher-Official/raw/main/download/Obsidian-Launcher-Setup-0.9.2.exe"><b>Download Obsidian Launcher 0.9.2</b></a>
   ·
   <a href="https://obsidian-launcher-4daa1f.netlify.app/">Website</a>
   ·
@@ -18,10 +18,11 @@
 
 ## Download and install
 
-1. Open the [latest release](https://github.com/obsidianlauncherofficial/Obsidian-launcher-Official/releases/latest).
-2. Download **`Obsidian-Launcher-Setup-<version>.exe`** and run it. It installs for your Windows user only and doesn't need administrator rights.
-   Prefer no installer? Download **`Obsidian-Launcher-<version>-portable.zip`**, unzip it anywhere and start `Obsidian Launcher.exe`.
+1. Download **[Obsidian-Launcher-Setup-0.9.2.exe](https://github.com/obsidianlauncherofficial/Obsidian-launcher-Official/raw/main/download/Obsidian-Launcher-Setup-0.9.2.exe)** (98 MB).
+2. Run it. It installs for your Windows user only and doesn't need administrator rights.
 3. Windows SmartScreen may warn you because the app isn't code-signed yet. Choose **More info → Run anyway**.
+
+SHA-256: `c4fe960d076b90707b6aed0804ccb0c8df3a6321fb87381f1e93763de3975a29`
 
 **Requirements:** Windows 10 or 11 (64-bit) and a Microsoft account that owns Minecraft: Java Edition (Xbox Game Pass for PC counts). Java is downloaded automatically from Mojang.
 
