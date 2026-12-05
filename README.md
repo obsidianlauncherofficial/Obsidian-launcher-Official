@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/download/v0.9.9/Obsidian-Launcher-Setup-0.9.9.exe"><b>Download Obsidian Launcher 0.9.9</b></a>
+  <a href="https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/download/v0.9.10/Obsidian-Launcher-Setup-0.9.10.exe"><b>Download Obsidian Launcher 0.9.10</b></a>
   ·
   <a href="https://obsidian-launcher-4daa1f.netlify.app/">Website</a>
   ·
@@ -18,11 +18,11 @@
 
 ## Download and install
 
-1. Download **[Obsidian-Launcher-Setup-0.9.9.exe](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/download/v0.9.9/Obsidian-Launcher-Setup-0.9.9.exe)** (98 MB) from the [latest release](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/latest). Installing over an older version keeps your instances, settings and accounts.
+1. Download **[Obsidian-Launcher-Setup-0.9.10.exe](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/download/v0.9.10/Obsidian-Launcher-Setup-0.9.10.exe)** (98 MB) from the [latest release](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/latest). Installing over an older version keeps your instances, settings and accounts.
 2. Run it. It installs for your Windows user only and doesn't need administrator rights.
 3. Windows SmartScreen may warn you because the app isn't code-signed yet. Choose **More info → Run anyway**.
 
-SHA-256: `945af7f32e18b6c443053784010e7393c99cd1c2489dee714692b76356fb6c3e`
+SHA-256: `80431beba3f69a6be7ba624bb351d3741529d5e0f6b15cff614ad9eb3ca3b541`
 
 Older versions are on the [releases page](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases).
 
