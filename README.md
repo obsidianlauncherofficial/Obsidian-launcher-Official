@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/download/v0.9.11/Obsidian-Launcher-Setup-0.9.11.exe"><b>Download Obsidian Launcher 0.9.11</b></a>
+  <a href="https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/download/v0.9.12/Obsidian-Launcher-Setup-0.9.12.exe"><b>Download Obsidian Launcher 0.9.12</b></a>
   ·
   <a href="https://obsidian-launcher-4daa1f.netlify.app/">Website</a>
   ·
@@ -18,7 +18,7 @@
 
 ## Download and install
 
-1. Download **[Obsidian-Launcher-Setup-0.9.11.exe](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/download/v0.9.11/Obsidian-Launcher-Setup-0.9.11.exe)** (98 MB) from the [latest release](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/latest). Installing over an older version keeps your instances, settings and accounts.
+1. Download **[Obsidian-Launcher-Setup-0.9.12.exe](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/download/v0.9.12/Obsidian-Launcher-Setup-0.9.12.exe)** (98 MB) from the [latest release](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/latest). Installing over an older version keeps your instances, settings and accounts.
 2. Run it. It installs for your Windows user only and doesn't need administrator rights.
 3. Windows SmartScreen may warn you because the app isn't code-signed yet. Choose **More info → Run anyway**.
 
@@ -44,6 +44,7 @@ You can browse and set up instances without signing in. Playing needs a signed-i
 - **Instances:** create Fabric or vanilla instances, start from a Modrinth modpack (`.mrpack`), or import another launcher's folder. Minecraft, Fabric, libraries and Java are downloaded and checked for you.
 - **Discover:** mods, shaders, resource packs and modpacks from Modrinth, filtered to your instance's version, with dependencies handled. Back and forward (mouse side buttons or Alt+←/→) return you to exactly where you were.
 - **Performance stack:** Obsidian instances come with a set of well-known performance mods (Sodium, Lithium, FerriteCore and others). Obsidian never lowers your graphics settings to get more FPS.
+- **World Hosting:** run a Minecraft server for your friends on your own PC. Create a world or import a copy of one (the original is never touched), and the launcher downloads Paper from PaperMC and checks it. Console, players (whitelist, kick, ban), network checks, backups and settings in one place. Bedrock players can join through Geyser on Minecraft 26.3. You accept Mojang's EULA yourself; nothing is opened on your router for you.
 - **Servers:** favourite servers with live player counts and ping, and one-click join.
 - **Live console and crash help:** the game's log, live and afterwards. When Minecraft crashes or won't start, the launcher explains the likely cause and offers fixes. You confirm every fix first, and nothing is deleted.
 - **Mod updates:** check installed mods against Modrinth and update the ones you choose.
