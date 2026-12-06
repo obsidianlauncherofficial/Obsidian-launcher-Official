@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/download/v0.9.15/Obsidian-Launcher-Setup-0.9.15.exe"><b>Download Obsidian Launcher 0.9.15</b></a>
+  <a href="https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/download/v0.9.16/Obsidian-Launcher-Setup-0.9.16.exe"><b>Download Obsidian Launcher 0.9.16</b></a>
   ·
   <a href="https://obsidian-launcher-4daa1f.netlify.app/">Website</a>
   ·
@@ -18,7 +18,7 @@
 
 ## Download and install
 
-1. Download **[Obsidian-Launcher-Setup-0.9.15.exe](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/download/v0.9.15/Obsidian-Launcher-Setup-0.9.15.exe)** (98 MB) from the [latest release](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/latest). Installing over an older version keeps your instances, settings and accounts.
+1. Download **[Obsidian-Launcher-Setup-0.9.16.exe](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/download/v0.9.16/Obsidian-Launcher-Setup-0.9.16.exe)** (98 MB) from the [latest release](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/latest). Installing over an older version keeps your instances, settings and accounts.
 2. Run it. It installs for your Windows user only and doesn't need administrator rights.
 3. Windows SmartScreen may warn you because the app isn't code-signed yet. Choose **More info → Run anyway**.
 
@@ -56,7 +56,7 @@ You can browse and set up instances without signing in. Playing needs a signed-i
 
 ## Obsidian Client
 
-A Fabric mod for **Minecraft 26.2** that the launcher adds to your instances. You can switch it off per instance. Open it in game with **Right Shift**.
+A Fabric mod for **Minecraft 26.1, 26.1.1, 26.1.2, 26.2 and 26.3** that the launcher adds to your instances. You can switch it off per instance. Open it in game with **Right Shift**.
 
 - **51 modules** in categories (HUD, Visuals, PvP, Quality of Life and more), each with its own settings: FPS counter, average FPS, ping, coordinates, direction, clock, keystrokes, armour, potion effects, CPS, combo counter, custom crosshair, zoom and more.
 - **HUD editor:** drag and scale every HUD element.
@@ -68,7 +68,7 @@ Your Minecraft settings are never changed by the client.
 
 ## Obsidian Core
 
-An optimisation mod for Minecraft 26.2 with Fabric. It works inside Obsidian and in any other Fabric launcher.
+An optimisation mod for Minecraft 26.1 – 26.3 with Fabric. It works inside Obsidian and in any other Fabric launcher.
 
 ## Status
 
