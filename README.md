@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/download/v0.9.13/Obsidian-Launcher-Setup-0.9.13.exe"><b>Download Obsidian Launcher 0.9.13</b></a>
+  <a href="https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/download/v0.9.15/Obsidian-Launcher-Setup-0.9.15.exe"><b>Download Obsidian Launcher 0.9.15</b></a>
   ·
   <a href="https://obsidian-launcher-4daa1f.netlify.app/">Website</a>
   ·
@@ -18,7 +18,7 @@
 
 ## Download and install
 
-1. Download **[Obsidian-Launcher-Setup-0.9.13.exe](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/download/v0.9.13/Obsidian-Launcher-Setup-0.9.13.exe)** (98 MB) from the [latest release](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/latest). Installing over an older version keeps your instances, settings and accounts.
+1. Download **[Obsidian-Launcher-Setup-0.9.15.exe](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/download/v0.9.15/Obsidian-Launcher-Setup-0.9.15.exe)** (98 MB) from the [latest release](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/latest). Installing over an older version keeps your instances, settings and accounts.
 2. Run it. It installs for your Windows user only and doesn't need administrator rights.
 3. Windows SmartScreen may warn you because the app isn't code-signed yet. Choose **More info → Run anyway**.
 
@@ -45,7 +45,7 @@ You can browse and set up instances without signing in. Playing needs a signed-i
 - **Discover:** mods, shaders, resource packs and modpacks from Modrinth, filtered to your instance's version, with dependencies handled. Back and forward (mouse side buttons or Alt+←/→) return you to exactly where you were.
 - **Performance stack:** Obsidian instances come with a set of well-known performance mods (Sodium, Lithium, FerriteCore and others). Obsidian never lowers your graphics settings to get more FPS.
 - **World Hosting**, in two modes:
-  - **LAN:** host one of your singleplayer worlds for people on your network. A safety copy is made first, and the world itself is never converted or moved. On Minecraft 26.3, Bedrock players can join through the Obsidian LAN Bridge (Geyser).
+  - **LAN:** host one of your singleplayer worlds for people on your network. A safety copy is made first, and the world itself is never converted or moved. On Minecraft 26.3 worlds, Bedrock players on phones, tablets and Windows can join too, through a local server with Geyser and Floodgate (Xbox sign-in). PlayStation, Xbox and Switch can't see LAN worlds through Geyser yet; the launcher checks each session and says so.
   - **Dedicated server:** a Paper server on your PC, downloaded from PaperMC and checked. You get a console, players, backups, network checks and settings. Bedrock crossplay is available on 26.3.
   - **Shared Hosting:** trusted friends can host the same server from their own PCs, one at a time, while you're offline. The world goes directly from PC to PC over an encrypted connection and is checked file by file; it isn't uploaded anywhere.
 - **Servers:** favourite servers with live player counts and ping, and one-click join.
