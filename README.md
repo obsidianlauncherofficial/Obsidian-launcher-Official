@@ -18,7 +18,7 @@
 
 ## Download and install
 
-1. Download **[Obsidian-Launcher-Setup-0.9.20.exe](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/raw/main/download/Obsidian-Launcher-Setup-0.9.20.exe)** (100 MB) from the [latest release](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/releases/latest). Installing over an older version keeps your instances, settings and accounts.
+1. Download **[Obsidian-Launcher-Setup-0.9.20.exe](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/raw/main/download/Obsidian-Launcher-Setup-0.9.20.exe)** (100 MB). Installing over an older version keeps your instances, settings and accounts.
 2. Run it. It installs for your Windows user only and doesn't need administrator rights.
 3. Windows SmartScreen may warn you because the app isn't code-signed yet. Choose **More info → Run anyway**.
 
