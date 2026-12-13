@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/obsidianlauncherofficial/obsidian-launcher-official/raw/main/download/Obsidian-Launcher-Setup-0.9.21.exe"><b>Download Obsidian Launcher 0.9.21</b></a>
+  <a href="https://github.com/obsidianlauncherofficial/obsidian-launcher-official/raw/main/download/Obsidian-Launcher-Setup-0.9.22.exe"><b>Download Obsidian Launcher 0.9.22</b></a>
   ·
   <a href="https://obsidian-launcher-4daa1f.netlify.app/">Website</a>
   ·
@@ -18,7 +18,7 @@
 
 ## Download and install
 
-1. Download **[Obsidian-Launcher-Setup-0.9.21.exe](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/raw/main/download/Obsidian-Launcher-Setup-0.9.21.exe)** (100 MB). Installing over an older version keeps your instances, settings and accounts.
+1. Download **[Obsidian-Launcher-Setup-0.9.22.exe](https://github.com/obsidianlauncherofficial/obsidian-launcher-official/raw/main/download/Obsidian-Launcher-Setup-0.9.22.exe)** (97 MB). Installing over an older version keeps your instances, settings and accounts.
 2. Run it. It installs for your Windows user only and doesn't need administrator rights.
 3. Windows SmartScreen may warn you because the app isn't code-signed yet. Choose **More info → Run anyway**.
 
